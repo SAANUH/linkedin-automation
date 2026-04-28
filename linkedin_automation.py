@@ -15,7 +15,7 @@ try:
     driver.get("https://www.linkedin.com/login")
 
     # Step 2: Enter credentials
-    driver.find_element(By.ID, "username").send_keys("sahanaharish1594@gmail.com")
+    driver.find_element(By.ID, "username").send_keys("saanu211521@gmail.com")
     driver.find_element(By.ID, "password").send_keys("saanuharish@1594")
 
     # Step 3: Click login
